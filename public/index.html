@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sandpiper Support Ops</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__title">Sandpiper Support Ops</div>
+          <div class="brand__subtitle">Resolve billing disputes end-to-end</div>
+        </div>
+        <div class="status" id="status"></div>
+      </header>
+
+      <main class="main">
+        <section class="panel panel--left">
+          <div class="panel__header">
+            <label class="search">
+              <span class="search__label">Search customers</span>
+              <input id="searchInput" type="search" placeholder="Name or email…" autocomplete="off" />
+            </label>
+          </div>
+          <div class="panel__body">
+            <table class="table" id="customerTable">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th class="num">Age</th>
+                  <th>Status</th>
+                  <th class="num">Amount Owed</th>
+                  <th>Reimbursed</th>
+                </tr>
+              </thead>
+              <tbody id="customerTbody"></tbody>
+            </table>
+            <div class="empty" id="customerEmpty" hidden>No customers found.</div>
+            <div class="empty" id="diagnostics" hidden></div>
+          </div>
+        </section>
+
+        <section class="panel panel--right">
+          <div class="panel__header">
+            <div class="panel__title">Customer details</div>
+          </div>
+          <div class="panel__body" id="detailPanel">
+            <div class="placeholder">
+              Select a customer from the list to view details, tickets, and actions.
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
